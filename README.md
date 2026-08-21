@@ -34,7 +34,7 @@ Rocks are grouped by classification, sorted by name, and annotated with an appro
 | Rock | Hardness | Vibe | Source |
 | --- | --- | --- | --- |
 | Limestone | 3.0 | agreeable | [USGS](https://www.usgs.gov/) |
-| Sandstone | 3.5 | coarse | [USGS](https://www.usgs.gov/) |
+| Sandstone | 6.0 | coarse | [Geology In](https://www.geologyin.com/2023/12/sandstone-sedimentary-rock.html) |
 
 ### Metamorphic
 
