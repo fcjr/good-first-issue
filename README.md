@@ -62,3 +62,7 @@ opening a pull request.
 ## License
 
 [MIT](LICENSE)
+
+## Code of Conduct
+
+See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
