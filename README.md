@@ -29,7 +29,7 @@ Rocks are grouped by classification, sorted by name, and annotated with an appro
 | Obsidian | 5.5 | extremely sharp | [USGS](https://www.usgs.gov/) |
 | Pumice | | buoyant | [USGS](https://www.usgs.gov/) |
 
-### Sedimantary
+### Sedimentary
 
 | Rock | Hardness | Vibe | Source |
 | --- | --- | --- | --- |
