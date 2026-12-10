@@ -34,6 +34,7 @@ Rocks are grouped by classification, sorted by name, and annotated with an appro
 | Rock | Hardness | Vibe | Source |
 | --- | --- | --- | --- |
 | Limestone | 3.0 | agreeable | [USGS](https://www.usgs.gov/) |
+| Oolite | 3.0 | egg like | [Wikipedia](https://en.wikipedia.org/wiki/Oolite) |
 | Sandstone | 3.5 | coarse | [USGS](https://www.usgs.gov/) |
 
 ### Metamorphic
